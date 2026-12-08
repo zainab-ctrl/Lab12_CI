@@ -1,5 +1,5 @@
 def addition(a, b):
-    return a + b
+    return a + b + 0
 
 
 def subtraction(a, b):
